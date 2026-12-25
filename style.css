@@ -1,0 +1,8 @@
+@font-face { font-family: Readex; src: url(readex.ttf); font-weight: 160 700; font-display: swap }
+:root { --ink: #2b1238; --page: #f7f3fa; --faint: #65536f; --link: #4a2560 }
+@media (prefers-color-scheme: dark) { :root { --ink: #f0e7f5; --page: #1c1125; --faint: #bfadca; --link: #ddbbf2 } }
+* { box-sizing: border-box } body { margin: 0; background: var(--page); color: var(--ink); font: 400 17px/1.7 Readex, sans-serif }
+main { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px } h1 { font-weight: 400; font-size: 34px; line-height: 1.25; text-wrap: balance } h2 { font-weight: 500; font-size: 21px; margin-top: 40px }
+a { color: var(--link) } .faint { color: var(--faint) } li { margin: 10px 0 } section[lang=ar] { border-top: 1px solid var(--faint); margin-top: 64px; padding-top: 24px }
+.sky { min-height: 100vh; min-height: 100svh; background: linear-gradient(#fff9, #fff0 55%), url(scene_dusk.webp) center 70% / cover; color: #2b1238; padding: 12vh 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center }
+.sky h1 { font-size: clamp(36px, 7vw, 64px); font-weight: 300; margin: 0 0 12px } .sky p { max-width: 34em; margin: 0 0 8px } .sky footer { margin-top: auto; background: #f7f3faee; padding: 10px 20px; border-radius: 14px } .sky a { color: #4a2560 }
